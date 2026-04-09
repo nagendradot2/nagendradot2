@@ -86,7 +86,7 @@ https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=tr
 
 ## 🔥 Contribution Streak
 
-![Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight)
+https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight
 
 ---
 
