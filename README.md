@@ -80,7 +80,7 @@
 
 ## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?color=00F7FF&lines=DevOps+Engineer;AWS+%7C+Docker+%7C+Kubernetes;Automation+Enthusiast;Always+Learning+New+Things)
 
 ---
 
